@@ -1,14 +1,14 @@
-![Animated signal trail from iOS through edge data to weld inspection](./signal-trail.svg)
+![Animated signal trail from mobile through edge data to weld inspection](./signal-trail.svg)
 
 # Hi, I'm Liuxb
 
-**Software engineer | Native iOS, industrial data, and inspection software**
+**Software engineer | Mobile development, industrial data, and inspection software**
 
-I spent nearly a decade building native iOS apps for social, community, and health products. I now build software for manufacturing, with a focus on welding data and quality inspection. My work spans collecting signals from shop-floor equipment, building the services that process them, and designing interfaces for operators and reviewers.
+I spent nearly a decade building native iOS apps for social, community, and health products, and I also develop for Android. I now build software for manufacturing, with a focus on welding data and quality inspection. My work spans collecting signals from shop-floor equipment, building the services that process them, and designing interfaces for operators and reviewers.
 
 ### What I've worked on
 
-- **Mobile development:** Native iOS apps and reusable components in Swift and Objective-C, plus cross-platform development with React Native and Flutter.
+- **Mobile development:** Native iOS apps and reusable components in Swift and Objective-C, Android app development, and cross-platform development with React Native and Flutter.
 - **Industrial data and edge computing:** PLC and Modbus integration, equipment data collection, and time-series processing and dashboards for production monitoring.
 - **Inspection and applied AI:** DICOM image viewing and radiographic weld inspection workflows that bring together AI-assisted defect detection, human review, annotation, and model retraining.
 - **Web and system integration:** Operator interfaces and dashboards with Vue, backend services in Go and Python, and integrations with manufacturing systems.
