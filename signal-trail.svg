@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="188" viewBox="0 0 960 188" role="img" aria-labelledby="title desc">
   <title id="title">From pocket to production</title>
-  <desc id="desc">A mobile signal crosses a waveform. A welding robot travels along a seam, then three data signals converge at a computer, which sends one result to inspection.</desc>
+  <desc id="desc">A mobile signal crosses a waveform. A welding robot travels along a seam, then three data signals converge at a computer, which sends one result to inspection. A final signal disappears through a dashed doorway into the unknown.</desc>
   <defs>
     <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#101b29"/><stop offset="1" stop-color="#121322"/></linearGradient>
     <linearGradient id="in" x2="100%"><stop stop-color="#67dcff"/><stop offset="1" stop-color="#78f2c5"/></linearGradient>
@@ -10,23 +10,20 @@
   <style>@media (prefers-reduced-motion: reduce) { .motion { display:none; } .carriage { display:none; } .still { display:inline; } }</style>
   <rect x="1" y="1" width="958" height="186" rx="20" fill="url(#bg)" stroke="#36465d"/>
   <rect x="2" y="2" width="956" height="184" rx="19" fill="url(#grid)"/>
-  <g font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.1" fill="#a7bad0">
-    <text x="24" y="28">// FROM POCKET TO PRODUCTION</text><circle cx="831" cy="24" r="3" fill="#78f2c5"/><text x="844" y="28">SIGNAL TRACE</text>
-  </g>
-  <path d="M105 104 H166 L178 90 L191 117 L204 104 H217 L233 70 L250 129 L264 91 L276 104 H345" fill="none" stroke="url(#in)" opacity=".74" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M443 141 H468 Q485 141 485 123 V111 Q485 104 502 104" fill="none" stroke="#f5bc77" stroke-width="2" opacity=".63"/>
-  <path d="M502 104 C526 104 531 76 556 76 H610 C638 76 650 95 670 96 H690" fill="none" stroke="#67dcff" stroke-width="1.7" opacity=".58"/>
-  <path d="M502 104 H690" fill="none" stroke="#78f2c5" stroke-width="1.7" opacity=".58"/>
-  <path d="M502 104 C526 104 531 132 556 132 H610 C638 132 650 113 670 112 H690" fill="none" stroke="#c4abff" stroke-width="1.7" opacity=".58"/>
-  <path d="M757 104 H883" fill="none" stroke="url(#out)" stroke-width="2.2" opacity=".66"/>
+  <path d="M97 104 H129 L140 91 L152 117 L164 104 H178 L193 77 L208 122 L221 93 L233 104 H268" fill="none" stroke="url(#in)" opacity=".74" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M373 141 H399 Q416 141 416 123 V111 Q416 104 433 104" fill="none" stroke="#f5bc77" stroke-width="2" opacity=".63"/>
+  <path d="M433 104 C466 104 484 71 525 71 H571 C612 71 623 95 645 96 H666" fill="none" stroke="#67dcff" stroke-width="1.7" opacity=".58"/>
+  <path d="M433 104 H666" fill="none" stroke="#78f2c5" stroke-width="1.7" opacity=".58"/>
+  <path d="M433 104 C466 104 484 137 525 137 H571 C612 137 623 113 645 112 H666" fill="none" stroke="#c4abff" stroke-width="1.7" opacity=".58"/>
+  <path d="M733 104 H800" fill="none" stroke="url(#out)" stroke-width="2.2" opacity=".66"/>
   <g fill="#152334" stroke="#67dcff" stroke-width="2">
     <rect x="59" y="72" width="31" height="61" rx="8"/>
     <path d="M70 80h9m-13 25 5-5 5 5 7-9m-13 29h8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <circle cx="105" cy="104" r="3" fill="#67dcff"/><circle cx="345" cy="104" r="3" fill="#78f2c5"/>
-  <g stroke-linecap="round">
+  <circle cx="97" cy="104" r="3" fill="#67dcff"/><circle cx="268" cy="104" r="3" fill="#78f2c5"/>
+  <g transform="translate(-70 0)" stroke-linecap="round">
     <path d="M359 139 H454" stroke="#7d6450" stroke-width="5"/><path d="M360 145 H451" stroke="#3e4c61" stroke-width="2" stroke-dasharray="4 5"/>
-    <path class="motion" d="M399 139 H443" pathLength="1" stroke="#ffcf8f" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" begin="1.22s" dur="1.27s" from="1" to="0" fill="freeze"/></path>
+    <path class="motion" d="M399 139 H443" pathLength="1" stroke="#ffcf8f" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" begin="1.03s" dur="1.25s" from="1" to="0" fill="freeze"/></path>
   </g>
   <defs><g id="arm" stroke-linecap="round" stroke-linejoin="round">
     <path d="M351 131h25l3 6h-31z" fill="#3f2e2b" stroke="#f5bc77" stroke-width="2"/>
@@ -36,15 +33,18 @@
     <path d="M403 99l2 10-6 16" fill="none" stroke="#ffc881" stroke-width="4"/>
     <path d="M399 125v7" stroke="#fff0ca" stroke-width="2"/>
   </g></defs>
+  <g transform="translate(-70 0)">
   <g class="still" display="none"><use href="#arm" transform="translate(21 0)"/></g>
   <g class="carriage"><use href="#arm"/>
     <g class="motion" opacity="0" stroke="#ffd698" stroke-width="1.6" stroke-linecap="round">
       <path d="M396 135l-5-5m10 4 5-6m-7 7 1-7m-4 9-7-1m13 1 7-2"/>
-      <animate attributeName="opacity" values="0;.9;.5;1;.65;0" keyTimes="0;.15;.35;.62;.85;1" begin="1.22s" dur="1.27s"/>
+      <animate attributeName="opacity" values="0;.9;.5;1;.65;0" keyTimes="0;.15;.35;.62;.85;1" begin="1.03s" dur="1.25s"/>
     </g>
-    <animateTransform attributeName="transform" type="translate" values="0 0;44 0" begin="1.22s" dur="1.27s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;44 0" begin="1.03s" dur="1.25s" fill="freeze"/>
   </g>
-  <circle cx="502" cy="104" r="4.4" fill="#ffd498"/>
+  </g>
+  <circle cx="433" cy="104" r="4.4" fill="#ffd498"/>
+  <g transform="translate(-24 0)">
   <g stroke="#78f2c5" stroke-linecap="round" stroke-linejoin="round">
     <rect x="692" y="74" width="64" height="49" rx="7" fill="#142c31" stroke-width="2"/>
     <rect x="699" y="81" width="50" height="34" rx="3" fill="#102028" stroke="#436d70"/>
@@ -53,21 +53,31 @@
     <rect class="motion" x="706" y="109" width="0" height="2.4" rx="1" fill="#b1ffe6" stroke="none"><animate attributeName="width" from="0" to="35" begin="3.58s" dur=".38s" fill="freeze"/></rect>
   </g>
   <g fill="#101a28"><circle cx="692" cy="96" r="2.7" stroke="#67dcff"/><circle cx="692" cy="104" r="2.7" stroke="#78f2c5"/><circle cx="692" cy="112" r="2.7" stroke="#c4abff"/></g>
-  <g fill="none" stroke="#c4abff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  </g>
+  <g transform="translate(-83 0)" fill="none" stroke="#c4abff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
     <path d="M861 90V80h12m21 0h12v10m0 27v10h-12m-21 0h-12v-10"/>
     <path d="M869 111h29m-22 0 8-10 7 10" opacity=".67"/>
   </g>
   <g font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="600" letter-spacing=".35" text-anchor="middle">
-    <text x="74" y="166" fill="#a5eaff">MOBILE</text><text x="231" y="166" fill="#a5f6db">WAVEFORM</text><text x="405" y="166" fill="#ffd4a5">ROBOT WELD</text><text x="587" y="166" fill="#c0def6">3-CH CAPTURE</text><text x="724" y="166" fill="#a5f6db">COMPUTE</text><text x="884" y="166" fill="#ddcaff">INSPECTION</text>
+    <text x="74" y="166" fill="#a5eaff">MOBILE</text><text x="335" y="166" fill="#ffd4a5">ROBOT WELD</text><text x="800" y="166" fill="#ddcaff">INSPECTION</text><text x="901" y="166" fill="#bdc9e5" font-size="12">WHAT'S NEXT?</text>
   </g>
-  <g class="motion" opacity="0"><circle r="9.5" fill="#b3f8ff" opacity=".24"/><circle r="4.5" fill="#b3f8ff"/><animateMotion path="M105 104 H166 L178 90 L191 117 L204 104 H217 L233 70 L250 129 L264 91 L276 104 H345" begin="0.08s" dur="1.08s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="0.08s" dur="1.08s"/></g>
-  <g class="motion" opacity="0"><circle r="9" fill="#ffd498" opacity=".24"/><circle r="4" fill="#ffd498"/><animateMotion path="M443 141 H468 Q485 141 485 123 V111 Q485 104 502 104" begin="2.39s" dur="0.24s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.39s" dur="0.24s"/></g>
-  <g class="motion" opacity="0"><circle r="9" fill="#67dcff" opacity=".24"/><circle r="4" fill="#67dcff"/><animateMotion path="M502 104 C526 104 531 76 556 76 H610 C638 76 650 95 670 96 H690" begin="2.59s" dur="1.03s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.59s" dur="1.03s"/></g>
-  <g class="motion" opacity="0"><circle r="9" fill="#78f2c5" opacity=".24"/><circle r="4" fill="#78f2c5"/><animateMotion path="M502 104 H690" begin="2.635s" dur="0.995s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.635s" dur="0.995s"/></g>
-  <g class="motion" opacity="0"><circle r="9" fill="#c4abff" opacity=".24"/><circle r="4" fill="#c4abff"/><animateMotion path="M502 104 C526 104 531 132 556 132 H610 C638 132 650 113 670 112 H690" begin="2.6799999999999997s" dur="0.96s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.6799999999999997s" dur="0.96s"/></g>
-  <g class="motion" opacity="0"><circle r="9.5" fill="#ddcaff" opacity=".24"/><circle r="4.5" fill="#ddcaff"/><animateMotion path="M718 104 H883" begin="3.98s" dur="0.82s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="3.98s" dur="0.82s"/></g>
-  <g class="motion" fill="none" stroke="#d9c7ff" opacity="0">
+  <g class="motion" opacity="0"><circle r="9.5" fill="#b3f8ff" opacity=".24"/><circle r="4.5" fill="#b3f8ff"/><animateMotion path="M97 104 H129 L140 91 L152 117 L164 104 H178 L193 77 L208 122 L221 93 L233 104 H268" begin="0.08s" dur="0.92s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="0.08s" dur="0.92s"/></g>
+  <g class="motion" opacity="0"><circle r="9" fill="#ffd498" opacity=".24"/><circle r="4" fill="#ffd498"/><animateMotion path="M373 141 H399 Q416 141 416 123 V111 Q416 104 433 104" begin="2.29s" dur="0.28s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.29s" dur="0.28s"/></g>
+  <g class="motion" opacity="0"><circle r="9" fill="#67dcff" opacity=".24"/><circle r="4" fill="#67dcff"/><animateMotion path="M433 104 C466 104 484 71 525 71 H571 C612 71 623 95 645 96 H666" begin="2.59s" dur="1.03s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.59s" dur="1.03s"/></g>
+  <g class="motion" opacity="0"><circle r="9" fill="#78f2c5" opacity=".24"/><circle r="4" fill="#78f2c5"/><animateMotion path="M433 104 H666" begin="2.635s" dur="0.995s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.635s" dur="0.995s"/></g>
+  <g class="motion" opacity="0"><circle r="9" fill="#c4abff" opacity=".24"/><circle r="4" fill="#c4abff"/><animateMotion path="M433 104 C466 104 484 137 525 137 H571 C612 137 623 113 645 112 H666" begin="2.6799999999999997s" dur="0.96s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="2.6799999999999997s" dur="0.96s"/></g>
+  <g class="motion" opacity="0"><circle r="9.5" fill="#ddcaff" opacity=".24"/><circle r="4.5" fill="#ddcaff"/><animateMotion path="M694 104 H800" begin="3.91s" dur="0.4s"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.91;1" begin="3.91s" dur="0.4s"/></g>
+  <g transform="translate(-83 0)" class="motion" fill="none" stroke="#d9c7ff" opacity="0">
     <rect x="858" y="77" width="51" height="53" rx="7"/><path d="M875 98l5 5 10-12" stroke="#9ef8d0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <animate attributeName="opacity" begin="4.72s" dur=".26s" from="0" to=".9" fill="freeze"/>
+    <animate attributeName="opacity" begin="4.26s" dur=".2s" from="0" to=".9" fill="freeze"/>
+  </g>
+  <path d="M824 104 H922" fill="none" stroke="#b8b8e5" opacity=".47" stroke-width="1.65" stroke-dasharray="4 6"/>
+  <path d="M876 122 V94 a17 17 0 0 1 34 0 v28" fill="none" stroke="#b9c8ed" stroke-width="1.9" stroke-dasharray="3.5 4.5" stroke-linecap="round"/>
+  <path d="M885 122 V95 a8 8 0 0 1 16 0 v27" fill="none" stroke="#a2b5f7" opacity=".26" stroke-width="1.2"/>
+  <path d="M925 96h4m3 8h3m3 8h2" fill="none" stroke="#ced7f1" opacity=".32" stroke-linecap="round"/>
+  <g class="motion" opacity="0">
+    <circle r="9" fill="#dde7ff" opacity=".23"/><circle r="4.5" fill="#eef2ff"/>
+    <animateMotion path="M824 104 H930" begin="4.39s" dur=".59s"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.60;1" begin="4.39s" dur=".59s"/>
   </g>
 </svg>
