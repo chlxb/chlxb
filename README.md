@@ -1,4 +1,4 @@
-![Animated signal trail: mobile, robot welding, three data streams, computer processing, inspection, and a doorway into the unknown](./signal-trail.svg?v=5)
+![Animated signal trail: mobile, robot welding, three data streams, computer processing, inspection, and a doorway into the unknown](https://github.com/chlxb/chlxb/raw/34f11e6826927f39195a5f3b619988b625eda745/signal-trail.svg)
 
 # Hi, I'm Liuxb
 
