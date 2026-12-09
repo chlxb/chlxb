@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156" role="img" aria-labelledby="title desc">
+  <title id="title">From pocket to production</title>
+  <desc id="desc">A signal travels from a phone through an industrial waveform to a weld-inspection frame.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101925"/><stop offset="1" stop-color="#10131f"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="130" y1="0" x2="710" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#76e3ff"/><stop offset=".52" stop-color="#82f7ce"/><stop offset="1" stop-color="#c6a7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a7bad7" opacity=".16"/></pattern>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { .moving { display: none; } }</style>
+  <rect x="1" y="1" width="838" height="154" rx="18" fill="url(#bg)" stroke="#344357"/>
+  <rect x="2" y="2" width="836" height="152" rx="17" fill="url(#grid)"/>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.2">
+    <text x="26" y="27" fill="#a5b6cc">// FROM POCKET TO PRODUCTION</text>
+    <circle cx="728" cy="23" r="3" fill="#82f7ce"/><text x="740" y="27" fill="#a5b6cc">SIGNAL</text>
+  </g>
+  <path d="M134 81 H339 L353 65 L370 97 L389 81 H400 L420 48 L442 108 L460 70 L475 81 H706" fill="none" stroke="url(#wire)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".74"/>
+  <g fill="#15212f" stroke="#76e3ff" stroke-width="2">
+    <rect x="87" y="52" width="32" height="58" rx="8"/>
+    <path d="M99 60h8m-13 25 5-5 5 5 8-10m-12 27h6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#c6a7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M725 68V58h12m22 0h12v10m0 26v10h-12m-22 0h-12V94"/>
+    <path d="M733 85h30" opacity=".45"/><path d="M742 85l5-8 5 8m-8 5 5-5 4 5"/>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="600" text-anchor="middle">
+    <text x="103" y="133" fill="#a5eaff">iOS</text><text x="420" y="133" fill="#a5f6db">EDGE DATA</text><text x="748" y="133" fill="#ddcaff">INSPECTION</text>
+  </g>
+  <circle cx="134" cy="81" r="3" fill="#76e3ff"/><circle cx="706" cy="81" r="3" fill="#c6a7ff"/>
+  <g class="moving" opacity="0">
+    <circle r="10" fill="#b5ffe9" opacity=".25"/><circle r="4.5" fill="#eefff9"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.89;1" dur="4.6s"/>
+    <animateMotion dur="4.6s" path="M134 81 H339 L353 65 L370 97 L389 81 H400 L420 48 L442 108 L460 70 L475 81 H706"/>
+  </g>
+</svg>
