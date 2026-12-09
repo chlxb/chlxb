@@ -59,7 +59,16 @@
     <path d="M869 111h29m-22 0 8-10 7 10" opacity=".67"/>
   </g>
   <g font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="600" letter-spacing=".35" text-anchor="middle">
-    <text x="74" y="166" fill="#a5eaff">MOBILE</text><text x="285" y="166" fill="#ffd4a5">ROBOT WELD</text><text class="still" display="none" x="620" y="166" fill="#a5f6db">COMPUTE</text><text class="motion" x="620" y="166" opacity="0" fill="#a5f6db">COMPUTE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.626087;0.651087;0.941304;0.981522;1" dur="9.2s" repeatCount="indefinite"/></text><text x="771" y="166" fill="#ddcaff">INSPECTION</text><text x="901" y="166" fill="#bdc9e5" font-size="12">WHAT'S NEXT?</text>
+    <text class="still" display="none" x="74" y="166" fill="#a5eaff">MOBILE</text>
+    <text class="motion" opacity="0" x="74" y="166" fill="#a5eaff">MOBILE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.011957;0.033696;0.961957;0.990217;1" dur="9.2s" repeatCount="indefinite"/></text>
+    <text class="still" display="none" x="285" y="166" fill="#ffd4a5">ROBOT WELD</text>
+    <text class="motion" opacity="0" x="285" y="166" fill="#ffd4a5">ROBOT WELD<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.171739;0.193478;0.961957;0.990217;1" dur="9.2s" repeatCount="indefinite"/></text>
+    <text class="still" display="none" x="620" y="166" fill="#a5f6db">COMPUTE</text>
+    <text class="motion" opacity="0" x="620" y="166" fill="#a5f6db">COMPUTE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.626087;0.647826;0.961957;0.990217;1" dur="9.2s" repeatCount="indefinite"/></text>
+    <text class="still" display="none" x="771" y="166" fill="#ddcaff">INSPECTION</text>
+    <text class="motion" opacity="0" x="771" y="166" fill="#ddcaff">INSPECTION<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.788043;0.809783;0.961957;0.990217;1" dur="9.2s" repeatCount="indefinite"/></text>
+    <text class="still" display="none" x="901" y="166" fill="#bdc9e5" font-size="12">WHAT'S NEXT?</text>
+    <text class="motion" opacity="0" x="901" y="166" fill="#bdc9e5" font-size="12">WHAT'S NEXT?<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.901087;0.922826;0.961957;0.990217;1" dur="9.2s" repeatCount="indefinite"/></text>
   </g>
   <g class="motion" opacity="0"><circle r="9.5" fill="#b3f8ff" opacity=".24"/><circle r="4.5" fill="#b3f8ff"/><animateMotion path="M97 104 H133 L151 78 L169 124 L185 104 H211" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.011957;0.171739;1" dur="9.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.011957;0.024739;0.158957;0.171739;1" dur="9.2s" repeatCount="indefinite"/></g>
   <g class="motion" opacity="0"><circle r="9" fill="#ffd498" opacity=".24"/><circle r="4" fill="#ffd498"/><animateMotion path="M323 141 H348 Q363 141 363 124 V115 Q363 104 381 104" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.377174;0.43587;1" dur="9.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.377174;0.38187;0.431174;0.43587;1" dur="9.2s" repeatCount="indefinite"/></g>
