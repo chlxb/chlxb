@@ -27,7 +27,7 @@
     <path d="M733 85h30" opacity=".45"/><path d="M742 85l5-8 5 8m-8 5 5-5 4 5"/>
   </g>
   <g font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="600" text-anchor="middle">
-    <text x="103" y="133" fill="#a5eaff">iOS</text><text x="420" y="133" fill="#a5f6db">EDGE DATA</text><text x="748" y="133" fill="#ddcaff">INSPECTION</text>
+    <text x="103" y="133" fill="#a5eaff">MOBILE</text><text x="420" y="133" fill="#a5f6db">EDGE DATA</text><text x="748" y="133" fill="#ddcaff">INSPECTION</text>
   </g>
   <circle cx="134" cy="81" r="3" fill="#76e3ff"/><circle cx="706" cy="81" r="3" fill="#c6a7ff"/>
   <g class="moving" opacity="0">
