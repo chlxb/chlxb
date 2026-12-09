@@ -1,3 +1,5 @@
+![Animated signal trail from iOS through edge data to weld inspection](./signal-trail.svg)
+
 # Hi, I'm Liuxb
 
 **Software engineer | Native iOS, industrial data, and inspection software**
