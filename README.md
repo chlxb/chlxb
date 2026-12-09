@@ -1,4 +1,4 @@
-![Animated signal trail from mobile through edge data to weld inspection](./signal-trail.svg)
+![Animated signal trail: mobile, robot welding, three data streams, computer processing, inspection, and a doorway into the unknown](./signal-trail.svg?v=3)
 
 # Hi, I'm Liuxb
 
